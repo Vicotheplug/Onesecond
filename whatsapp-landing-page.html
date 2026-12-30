@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5fbf7"><title>Join Our WhatsApp Community</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:20px 14px;display:grid;place-items:center;background:radial-gradient(circle at 12% 8%,#dff7e9,transparent 34%),radial-gradient(circle at 90% 90%,#e8f8ee,transparent 32%),#f6fbf8;color:#14271e;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.card{width:min(100%,540px);padding:56px 32px 44px;text-align:center;background:#fff;border:1px solid #e7f0ea;border-radius:30px;box-shadow:0 24px 70px #15482b12;animation:rise .45s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.logo{width:100px;height:100px;margin:0 auto 28px;display:grid;place-items:center;border-radius:29px;color:#fff;background:linear-gradient(145deg,#29d77b,#0eaa5b);box-shadow:0 12px 25px #18b96835}.logo svg{width:58px;height:58px}
+.eyebrow{margin:0 0 12px;color:#0e9e55;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{max-width:420px;margin:0 auto 16px;font-size:clamp(32px,7vw,46px);line-height:1.12;letter-spacing:-1.6px;font-weight:780}
+.subtitle{max-width:390px;margin:0 auto;color:#78847d;font-size:clamp(16px,3.8vw,19px);line-height:1.65}
+.spinner{width:48px;height:48px;margin:34px auto 25px;border:5px solid #e5f5eb;border-top-color:#18b968;border-right-color:#18b968;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.status{margin:0 0 22px;color:#68766e;font-size:15px;line-height:1.5}
+.join{min-height:64px;width:100%;max-width:390px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;color:#fff;background:linear-gradient(135deg,#20c875,#0eaa5b);box-shadow:0 9px 20px #14b56330;text-decoration:none;font-size:17px;font-weight:750;transition:transform .18s,box-shadow .18s}
+.join:hover{transform:translateY(-2px);box-shadow:0 12px 24px #14b56340}.note{margin:22px 0 0;color:#98a19b;font-size:13px;line-height:1.5}
+@media(max-width:480px){.card{padding:46px 21px 36px;border-radius:26px}.logo{width:92px;height:92px;margin-bottom:25px}.join{min-height:60px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style></head>
+<body><main class="card">
+<div class="logo" aria-label="WhatsApp"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 4.5a19 19 0 0 0-16.3 28.8L5.5 42.5l9.5-2.4A19 19 0 1 0 24 4.5Z" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.2 14.8c-.7-1.4-1.3-1.4-2-1.4h-1.7c-.7 0-1.6.3-2.4 1.2-.8.9-3.1 3-3.1 7.3s3.2 8.5 3.6 9.1c.5.6 6.1 9.8 15.1 13.3 7.5 2.9 9 2.4 10.6 2.2 1.6-.2 5.2-2.2 5.9-4.2.7-2.1.7-3.8.5-4.2-.2-.4-.8-.6-1.7-1.1-.9-.4-5.2-2.5-6-2.8-.8-.3-1.4-.4-1.9.5-.6.9-2.2 2.8-2.7 3.4-.5.6-1 .7-1.9.2-.9-.4-3.7-1.4-7-4.3-2.6-2.3-4.4-5.2-4.9-6.1-.5-.9-.1-1.4.3-1.8.4-.4.9-1 1.4-1.5.5-.6.7-.9.9-1.5.3-.6.2-1.1-.1-1.5-.2-.4-1.9-4.7-2.7-6.5Z" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" transform="translate(3 0) scale(.86)"/></svg></div>
+<p class="eyebrow">You're almost there</p><h1>Taking you to WhatsApp</h1>
+<p class="subtitle">Please wait while we connect you to our community.</p>
+<div class="spinner" role="status" aria-label="Connecting"></div>
+<p class="status">Your WhatsApp invitation is opening…</p>
+<a class="join" id="joinButton" href="https://chat.whatsapp.com/BUvw3wOkcD56dUxdDhU4wK">Join WhatsApp Community</a>
+<p class="note">You can review the invitation before joining the group.</p>
+</main><script>
+const whatsappGroupLink="https://chat.whatsapp.com/BUvw3wOkcD56dUxdDhU4wK";
+document.getElementById("joinButton").href=whatsappGroupLink;
+// Automatically redirect visitors after 1 second.
+window.setTimeout(()=>{window.location.href=whatsappGroupLink;},1000);
+</script></body></html>
